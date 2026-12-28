@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #1e2637;
+    --color-secondary: #2d4a8a;
+    --color-accent: #40444e;
+    --breakpoint-sm: 480px;
+    --font-Poppins: "Poppins", sans-serif;
+    --font-display: "Playfair Display, serif";
+     --animate-reviews: reviews 25s linear infinite;
+    
+}
+@layer base {
+    body {
+        overflow-x: hidden;
+        font-family: "Poppins";
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+@layer components {
+    .hover-open-menu {
+        @apply invisible opacity-0 w-45 group-hover:visible group-hover:opacity-100 absolute left-0 top-full mt-9 space-y-2 bg-white transition-all duration-300
+    }
+
+    .nav-link-bg {
+
+        @apply border-b p-3 border-gray-200 pb-2 transition-all duration-300 hover:bg-blue-100
+    }
+
+    .nav-link-move {
+        @apply block text-sm hover:translate-x-1.5 transition-all duration-300;
+    }
+}
+
+@layer components {
+    .primary-btn {
+        @apply bg-secondary border-none px-3 py-3 md:px-3.5 md:py-3.5 lg:px-10 lg:py-4.5 font-medium text-xs md:text-sm lg:text-base  hover:bg-primary hover:text-white
+         text-white transition-all duration-300 ease-in-out;
+    }
+
+    .secondary-btn {
+        @apply bg-transparent border border-primary text-primary px-2.5 py-3 md:px-5 md:py-3.5 lg:px-10 lg:py-4 md:text-sm lg:text-base
+        font-medium text-xs hover:bg-secondary hover:text-white transition-all duration-300 ease-in-out;
+    }
+    .hover-open-support-notification {
+        @apply absolute right-9 whitespace-nowrap bg-white px-3 py-4 text-sm text-[#232323]
+            opacity-0 invisible group-hover:opacity-100 group-hover:visible
+            transition-all duration-200
+    }
+     .hover-open-brand-notification {
+        @apply absolute -right-10 -top-11 whitespace-nowrap bg-primary px-12 py-1.5 text-sm text-white rounded-md
+            opacity-0 invisible group-hover:opacity-100 group-hover:visible
+            transition-all duration-200
+    }
+
+     .hover-open-header-notification {
+        @apply absolute left-0 top-10 whitespace-nowrap bg-secondary px-12 py-1.5 text-sm text-white rounded-md
+            opacity-0 invisible group-hover:opacity-100 group-hover:visible
+            transition-all duration-200 z-10
+    }
+
+    .hover-open-footer-notification {
+        @apply absolute left-0 -top-11 whitespace-nowrap bg-secondary px-12 py-1.5 text-sm text-white rounded-md
+            opacity-0 invisible group-hover:opacity-100 group-hover:visible
+            transition-all duration-200 z-10
+    }
+}
+
+@layer components {
+    .portfolio-image-transition {
+        @apply transition-all w-full h-auto duration-500 ease-in-out group-hover:opacity-40
+    }
+
+    .portfolio-card-hover {
+        @apply absolute bottom-0 left-10 w-fit bg-secondary pl-4 pr-15 py-5 text-white
+            translate-y-full opacity-0 transition-all duration-500 ease-in-out flex flex-col
+            group-hover:-translate-y-6 group-hover:opacity-100
+    }
+}
+@layer components {
+    .blog-plus-icon {
+        @apply absolute inset-0 z-20 flex items-center justify-center text-4xl text-white
+                scale-50 opacity-0
+                transition-all duration-500 ease-out
+                group-hover:scale-100 group-hover:opacity-100;
+    }
+    .blog-card-black-overlay {
+        @apply absolute inset-0 z-10 bg-black/60 scale-y-0
+                transition-transform duration-700 ease-in-out
+                group-hover:scale-y-100;
+    }
+}
+
+.nav-link {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-link {
+    position: relative;
+    display: inline-block;
+
+
+    &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -36px;
+        width: 100%;
+        height: 2px;
+        background-color: var(--color-secondary);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 300ms ease-in-out;
+
+    }
+
+    &:hover::after {
+        transform: scaleX(1);
+    }
+}
+.nav-link:hover {
+    color: var(--color-secondary);
+}
+
+@keyframes reviews {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  
+.animate-text {
+    animation: slideFromTop 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+  @keyframes slideFromTop {
+    from {
+        opacity: 0;
+        transform: translateY(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-text-left {
+    animation: slideFromleft 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+  @keyframes slideFromleft {
+    from {
+        opacity: 0;
+        transform: translatex(-80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+
+.animate-text-right {
+    animation: slideFromright 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+  @keyframes slideFromright {
+    from {
+        opacity: 0;
+        transform: translatex(80px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+
+
+
+.animate-ball-top {
+    animation: slideballtop 4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes slideballtop {
+    from {
+        opacity: 0;
+        transform: translatey(-200px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translatey(0);
+    }
+}
+
+.animate-ball-right {
+    animation: slideballright 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes slideballright {
+    from {
+        opacity: 0;
+        transform: translatex(100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+
+.zoom-out {
+    animation: zoomOut 3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes zoomOut {
+    from {
+        transform: scale(.6);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

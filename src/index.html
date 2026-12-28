@@ -1,0 +1,1419 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karimi-Solutions</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body id="top">
+    <!---fixed-menu-Support-list-->
+
+    <div class="fixed z-50 shadow-xl right-0 top-35 md:top-50 lg:top-60 bg-white px-4 py-5">
+        <ul class="flex flex-col gap-6 text-accent">
+            <li class="relative group">
+                <a href="" class="flex items-center">
+                    <i class="fa-solid fa-headset text-lg text-[#232323]"></i>
+                    <span class="hover-open-support-notification">
+                        Support
+                    </span>
+                </a>
+            </li>
+            <li class="relative group">
+                <a href="" class="flex items-center">
+                    <i class="fa-solid fa-pencil text-lg text-[#232323]"></i>
+                    <span class="hover-open-support-notification">
+                        Customization
+                    </span>
+                </a>
+            </li>
+            <li class="relative group">
+                <a href="" class="flex items-center">
+                    <i class="fa-solid fa-cart-shopping text-lg text-[#232323]"></i>
+                    <span class="hover-open-support-notification">
+                        Buy
+                    </span>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <!----Feixed-menu-Support-list-end---->
+    <!--back-to-top-btn---->
+    <a href="#top" class="fixed bottom-8 right-8 z-50 size-10 rounded-md
+          bg-secondary text-white flex items-center justify-center
+          shadow-lg">
+        <i class="fa-solid fa-angle-up"></i>
+    </a>
+    <!----back-to-top-end-->
+
+    <!------Header (desktop only)------>
+    <header class="hidden lg:block min-h-13 bg-primary">
+        <div class="flex justify-between items-center min-h-13 px-5 max-w-7xl mx-auto text-white">
+            <ul class="flex gap-2 text-xs">
+                <li><i class="fa-solid fa-location-dot"></i> <span>24 Tech Road St, NY 10023</span></li>
+                <li aria-hidden="true">|</li>
+                <li><i class="fa-regular fa-envelope"></i> <a href="mailto:example@email.com">example@email.com</a></li>
+            </ul>
+            <div class="flex items-center gap-5">
+                <p class="text-xs"><i class="fa-regular fa-clock"></i> Office hours: 9:00 am - 5:00 pm</p>
+                <ul class="flex gap-3 text-xs">
+                    <li class="relative group">
+                        <a class="hover:text-secondary transition-all ease-in-out duration-150" href=""><span><i
+                                    class="fa-brands fa-facebook-f"></i></span></a>
+                        <span class="hover-open-header-notification">facebook</span>
+                    </li>
+                    <li class="relative group">
+                        <a class="hover:text-secondary transition-all ease-in-out duration-150" href=""><span><i
+                                    class="fa-brands fa-twitter"></i></span></a>
+                        <span class="hover-open-header-notification">Twitter</span>
+                    </li>
+                    <li class="relative group">
+                        <a class="hover:text-secondary transition-all ease-in-out duration-150" href=""><span><i
+                                    class="fa-brands fa-instagram"></i></span></a>
+                        <span class="hover-open-header-notification">Instagram</span>
+                    </li>
+                    <li class="relative group">
+                        <a class="hover:text-secondary transition-all ease-in-out duration-150" href=""><span><i
+                                    class="fa-brands fa-linkedin"></i></span></a>
+                        <span class="hover-open-header-notification">Linkedin</span>
+                    </li>
+                </ul>
+                <a class="bg-secondary text-white text-sm font-medium px-5 py-4 hover:bg-white hover:text-primary transition-all ease-in-out duration-300"
+                    href="#">Get a Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <!----Navbar (mobile + tablet)---->
+    <nav class="lg:hidden relative z-40 bg-white">
+        <div class="flex justify-between items-center px-5 h-20">
+            <button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobile-menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+            <a href="#"><img class="h-10 w-auto max-w-40 object-contain" src="images/logo.png" alt="Altech logo"></a>
+            <div class="flex gap-2">
+                <a class="w-7 flex h-7 bg-secondary rounded-md text-white justify-center items-center text-xs" href="#"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-7 relative flex h-7 bg-primary rounded-md text-white justify-center items-center text-xs"
+                    href="#" aria-label="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span
+                        class="absolute -top-3 -right-1 bg-secondary text-white rounded-full w-4 h-4 flex items-center justify-center text-xs">0</span>
+                </a>
+            </div>
+        </div>
+        <ul id="mobile-menu"
+            class="hidden absolute left-0 right-0 top-full max-h-[calc(100vh-5rem)] overflow-y-auto bg-white shadow-lg border-t border-gray-200 px-5 py-3 text-primary font-medium">
+            <li><a class="block py-2 text-secondary" href="#">Home</a></li>
+            <li>
+                <details class="group mobile-accordion">
+                    <summary
+                        class="flex justify-between items-center py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                        Pages
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <ul class="pl-4 pb-2 border-l-2 border-secondary/30 ml-1">
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Our
+                                Experts</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">FaQs</a>
+                        </li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Error
+                                page</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary"
+                                href="services.html">Elements</a></li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details class="group mobile-accordion">
+                    <summary
+                        class="flex justify-between items-center py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                        Services
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <ul class="pl-4 pb-2 border-l-2 border-secondary/30 ml-1">
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Our
+                                Experts</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">FaQs</a>
+                        </li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Error
+                                page</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary"
+                                href="services.html">Elements</a></li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details class="group mobile-accordion">
+                    <summary
+                        class="flex justify-between items-center py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                        Project
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <ul class="pl-4 pb-2 border-l-2 border-secondary/30 ml-1">
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Our
+                                Experts</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">FaQs</a>
+                        </li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Error
+                                page</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary"
+                                href="services.html">Elements</a></li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details class="group mobile-accordion">
+                    <summary
+                        class="flex justify-between items-center py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                        Blog
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <ul class="pl-4 pb-2 border-l-2 border-secondary/30 ml-1">
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Our
+                                Experts</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">FaQs</a>
+                        </li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Error
+                                page</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary"
+                                href="services.html">Elements</a></li>
+                    </ul>
+                </details>
+            </li>
+            <li>
+                <details class="group mobile-accordion">
+                    <summary
+                        class="flex justify-between items-center py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                        Shop
+                        <i
+                            class="fa-solid fa-chevron-down text-xs transition-transform duration-200 group-open:rotate-180"></i>
+                    </summary>
+                    <ul class="pl-4 pb-2 border-l-2 border-secondary/30 ml-1">
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">About Us
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Services
+                                2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Our
+                                Experts</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">FaQs</a>
+                        </li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 1</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Contact
+                                us 2</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary" href="services.html">Error
+                                page</a></li>
+                        <li><a class="block py-2 text-sm text-accent hover:text-secondary"
+                                href="services.html">Elements</a></li>
+                    </ul>
+                </details>
+            </li>
+        </ul>
+    </nav>
+
+    <!---Navbar (desktop)--->
+    <nav class="hidden lg:flex justify-between items-center max-w-7xl mx-auto h-25 px-7 relative z-40">
+        <a href="#"><img src="images/logo.png" alt="Altech logo" class="h-10 w-auto max-w-40 object-contain"></a>
+        <ul class="flex items-center gap-6 xl:gap-8">
+            <li><a class="text-secondary relative pb-9 font-medium border-b-2" href="#">Home</a></li>
+            <li class="relative group">
+                <a class="nav-link" href="#">Pages</a>
+                <ul class="hover-open-menu">
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Our Experts</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">FaQs</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Error page</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Elements</a></li>
+                </ul>
+            </li>
+            <li class="relative group">
+                <a class="nav-link" href="#">Services</a>
+                <ul class="hover-open-menu">
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Our Experts</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">FaQs</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Error page</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Elements</a></li>
+                </ul>
+            </li>
+            <li class="relative group">
+                <a class="nav-link" href="#">Project</a>
+                <ul class="hover-open-menu">
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Our Experts</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">FaQs</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Error page</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Elements</a></li>
+                </ul>
+            </li>
+            <li class="relative group">
+                <a class="nav-link" href="#">Blog</a>
+                <ul class="hover-open-menu">
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Our Experts</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">FaQs</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Error page</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Elements</a></li>
+                </ul>
+            </li>
+            <li class="relative group">
+                <a class="nav-link" href="#">Shop</a>
+                <ul class="hover-open-menu">
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">About Us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Services 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Our Experts</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">FaQs</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 1</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Contact us 2</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Error page</a></li>
+                    <li class="nav-link-bg"><a class="nav-link-move" href="services.html">Elements</a></li>
+                </ul>
+            </li>
+            <li class="text-lg text-gray-200" aria-hidden="true">|</li>
+            <li class="flex gap-2">
+                <a class="w-7 flex h-7 bg-secondary rounded-md text-white justify-center items-center text-xs" href="#"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a class="w-7 relative flex h-7 bg-primary rounded-md text-white justify-center items-center text-xs"
+                    href="#" aria-label="Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span
+                        class="absolute -top-3 -right-1 bg-secondary text-white rounded-full w-5 h-5 flex items-center justify-center text-xs">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!----Main-Hero-Section------>
+    <main>
+        <section class="relative min-h-[300px] md:min-h-[500px] lg:min-h-[600px] w-full overflow-hidden pb-10">
+            <div class="absolute inset-0 bg-cover bg-no-repeat bg-center bg-[url(images/main-bg-banner.jpg)]"></div>
+
+            <!-- hero text -->
+            <div
+                class="relative z-10 max-w-7xl mx-auto px-3 md:px-10 lg:px-15 pt-10 md:pt-24 lg:pt-32 flex flex-col gap-1 lg:gap-5 lg:max-w-7xl">
+                <div class="flex flex-col gap-1 md:gap-3 lg:gap-5 ">
+                    <p class="animate-text-right hidden sm:block text-sm md:text-base lg:text-lg font-medium text-secondary">Trust and
+                        Client Focus</p>
+                    <h1
+                        class="animate-text text-3xl md:text-5xl lg:text-6xl lg:font-bold lg:tracking-wide text-primary font-medium text-center sm:text-left">
+                        <span class="block">Don’t listen to what</span>
+                        <span class="block">they say. <span class="text-secondary font-bold">Go see</span></span>
+                    </h1>
+                    <p class="animate-text-left hidden sm:block text-xs text-accent md:text-sm lg:text-base font-medium leading-loose">
+                        We are equipped with updated technical knowledge to serve our customers
+                        <br class="hidden lg:block">
+                        properly. Our method of application maintains the industry
+                    </p>
+                    <div
+                        class="flex flex-col sm:flex-row gap-2 md:gap-3 lg:gap-4 justify-center sm:justify-start items-center sm:items-start mt-3">
+                        <a class="primary-btn" href="#">Read More</a>
+                        <a class="secondary-btn" href="#">Contact us</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- decorations: anchored to a centered container, not the full-width section -->
+            <div class="hidden lg:block absolute inset-0 max-w-7xl mx-auto pointer-events-none" aria-hidden="true">
+                <img class="zoom-out absolute top-10 right-0 h-[90%] w-auto max-w-[45%] object-contain"
+                    src="images/home-image-man-2.png" alt="" loading="lazy">
+                <span class="bg-secondary w-10 h-10 rounded-full absolute top-30 right-[36%] animate-ball-top"></span>
+                <span class="bg-primary w-6 h-6 rounded-full absolute bottom-37 right-15"></span>
+                <span class="bg-[#B6BFD5] w-8 h-8 rounded-full absolute top-38 right-22 animate-ball-right"></span>
+                <div
+                    class="absolute right-[36%] bottom-2 bg-secondary w-37 h-37 rounded-full text-white flex justify-center flex-col items-center">
+                    <i class="fa-regular fa-paper-plane text-3xl"></i>
+                    <p class="text-base mt-2">100% client</p>
+                    <p class="text-base">satisfaction</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!----Main-Hero-Section-End------>
+
+    <!---About-section-start---->
+    <section>
+        <div class="px-3 md:px-10 lg:px-15 pt-5 md:pt-10 lg:pt-20 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                <!--About-image-->
+                <div class="w-full">
+                    <img src="images/about-left-image.png" alt="About Image" class="w-full h-auto object-contain">
+                </div>
+                <!--About-content-->
+                <div class=" pt-5 md:pt-10 lg:pt-15 px-3 py-5 bg-[#f7f9fe]">
+                    <div
+                        class="relative after:content-[''] after:absolute after:left-0 after:-bottom-3 after:w-12 after:h-1 after:bg-secondary">
+                        <h6 class="text-base md:text-lg  text-secondary font-normal mb-4">About Altech</h6>
+                        <div class="text-primary text-2xl md:text-3xl lg:text-4xl font-medium">
+                            <h1>We Deal With The Aspects of </h1>
+                            <h1>Professional <span class="text-secondary italic">It Services</span></h1>
+                        </div>
+                    </div>
+                    <p
+                        class="text-accent text-xs md:text-sm lg:text-base text-justify font-normal mt-10 leading-relaxed">
+                        We listen. We advise. We design, together. Happy customers and ongoing relationships are what we
+                        strive for. Success is measured by results, the most important being how our clients feel about
+                        their experience with us.
+                    </p>
+                    <div class="flex flex-col gap-2 lg:flex-row">
+                        <div class="flex items-center gap-4 mt-6">
+                            <span><i class="fa-solid fa-medal text-3xl text-secondary"></i></span>
+                            <div>
+                                <h6 class="text-lg md:text-sm lg:text-lg font-bold mb-1 text-primary">Award Ceremony
+                                </h6>
+                                <p class="text-accent text-xs md:text-sm lg:text-sm">
+                                    Quick Productive Just in time Strategic theme
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 mt-6">
+                            <span><i class="fa-regular fa-bookmark text-3xl text-secondary"></i></span>
+                            <div>
+                                <h6 class="text-lg md:text-sm lg:text-lg font-bold text-primary">Award Ceremony</h6>
+                                <p class="text-accent text-xs md:text-sm lg:text-sm">
+                                    Quick Productive Just in time Strategic theme
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-b border-gray-300 mt-10"></div>
+                    <div class="mt-9 flex flex-col lg:flex-row lg:items-center lg:gap-9 gap-3">
+                        <div>
+                            <img src="images/about-sign.png" alt="">
+                        </div>
+                        <div class="px-10">
+                            <h6
+                                class="text-lg md:text-sm lg:text-lg font-bold mb-1 text-primary
+                            relative before:content-[''] before:absolute before:-left-10 before:bottom-3 before:w-6 before:h-px before:bg-primary">
+                                John Martin</h6>
+                            <p class="text-accent text-xs md:text-sm lg:text-sm">Chairman & Founder Altech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!----About-section-End------>
+
+    <!---Trusted-Customers-Start-->
+    <section class="">
+        <div class="bg-[url(images/row-bgimage-6.jpg)] bg-cover bg-center bg-no-repeat">
+            <!------content----->
+            <div class="grid grid-cols-12 pt-10">
+                <div
+                    class="col-span-12 lg:col-span-9 bg-secondary text-white pb-10 pt-5 px-3 md:px-10 lg:px-15 max-w-7xl mx-auto">
+                    <div
+                        class="relative after:content-[''] after:absolute after:left-0 after:-bottom-3 after:w-12 after:h-1 after:bg-white z-10">
+                        <h6 class="text-base md:text-lg   font-normal mb-4 mt-5">About Altech</h6>
+                        <div class="text-2xl md:text-3xl lg:text-4xl font-medium">
+                            <h1>Trusted By 5,000+ Happy </h1>
+                            <h1> <span class=" italic">Customers</span></h1>
+                        </div>
+                    </div>
+                    <p
+                        class="opacity-70 mt-8 text-sm md:text-base lg:text-base text-justify font-normal leading-relaxed">
+                        We listen. We advise. We design, together. Happy customers and ongoing relationships are what we
+                        strive for. Success is measured by results, the most important being how our clients feel about
+                        their experience with us. These reviews we’re onto something.
+                    </p>
+                    <div class="flex flex-wrap gap-4 md:gap-10 lg:gap-15 mt-7 md:mt-10">
+                        <div class="flex gap-3 items-center">
+                            <span>
+                                <i class="fa-solid fa-user-clock text-3xl"></i>
+                            </span>
+                            <h6 class="font-medium text-base md:text-lg">100% Satisfication</h6>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <span>
+                                <i class="fa-solid fa-city text-3xl"></i>
+                            </span>
+                            <h6 class="font-medium text-base md:text-lg"> World Class Architect</h6>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <span>
+                                <i class="fa-solid fa-computer text-3xl"></i>
+                            </span>
+                            <h6 class="font-medium text-base md:text-lg">World class Design</h6>
+                        </div>
+                    </div>
+                    <div class="flex gap-3 md:gap-10 lg:gap-18 flex-wrap mt-8 md:mt-12">
+                        <div class="flex gap-3 items-center">
+                            <span>
+                                <i class="fa-solid fa-user-tag text-3xl"></i>
+                            </span>
+                            <div>
+                                <h6 class="text-4xl font-medium">478</h6>
+                                <p>Happy Customers</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <span>
+                                <i class="fa-solid fa-diagram-project text-3xl"></i>
+                            </span>
+                            <div>
+                                <h6 class="text-4xl font-medium">642</h6>
+                                <p>Projects Completed</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-center">
+                            <span>
+                                <i class="fa-solid fa-globe text-3xl"></i>
+                            </span>
+                            <div>
+                                <h6 class="text-4xl font-medium">578</h6>
+                                <p>Cloud Designs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!---services-->
+        <div class="bg-[url(images/row-bgimage-7.png)] bg-cover bg-center bg-no-repeat bg-primary text-white">
+            <div class="pt-8 md:pt-12 lg:pt-30 pb-30">
+                <!--content---->
+                <div class="text-center">
+                    <div>
+                        <h6 class="text-lg font-medium mb-2">Our Services</h6>
+                    </div>
+                    <div class="text-2xl font-medium md:text-3xl lg:text-4xl">
+                        <h1>We Run All Kinds Of IT Services</h1>
+                        <h1>with 20 years of <span class="italic">experience</span></h1>
+                    </div>
+                </div>
+                <!---cards---->
+                <div
+                    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-10 px-3 md:px-10 lg:px-15 max-w-7xl mx-auto">
+
+                    <!-- 1st Card -->
+                    <div
+                        class="px-4 py-5 lg:px-6 lg:py-8 border border-gray-400 rounded-md group relative overflow-hidden">
+                        <!-- Hover Background -->
+                        <div
+                            class="absolute inset-0 -translate-y-full bg-secondary transition-transform duration-700 ease-in-out group-hover:translate-y-0 z-0">
+                        </div>
+                        <!-- Card Content -->
+                        <div class="relative z-10 flex flex-col gap-4">
+                            <!-- Icon -->
+                            <span>
+                                <i
+                                    class="fa-brands fa-openai text-3xl group-hover:text-white transition-colors duration-300"></i>
+                            </span>
+                            <h6 class="text-lg font-medium group-hover:text-white">
+                                Experience Design
+                            </h6>
+                            <p class="text-sm text-justify opacity-80 leading-relaxed group-hover:text-white">
+                                UX team create web solutions that are both intuitively tailored
+                                to match our clients’ specific tasks.
+                            </p>
+                            <a class="text-sm font-medium group-hover:text-white transition-colors duration-300"
+                                href="">
+                                Read More
+                                <span>
+                                    <i class="fa-solid fa-angles-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 2nd Card -->
+                    <div
+                        class="px-4 py-5 lg:px-6 lg:py-8 border border-gray-400 rounded-md group relative overflow-hidden">
+                        <!-- Hover Background -->
+                        <div
+                            class="absolute inset-0 -translate-y-full bg-secondary transition-transform duration-700 ease-in-out group-hover:translate-y-0 z-0">
+                        </div>
+                        <!-- Card Content -->
+                        <div class="relative z-10 flex flex-col gap-4">
+                            <!-- Icon -->
+                            <span>
+                                <i
+                                    class="fa-brands fa-think-peaks text-3xl group-hover:text-white transition-colors duration-300"></i>
+                            </span>
+                            <h6 class="text-lg font-medium group-hover:text-white">
+                                Digital Services
+                            </h6>
+                            <p class="text-sm text-justify opacity-80 leading-relaxed group-hover:text-white">
+                                UX team create web solutions that are both intuitively tailored
+                                to match our clients’ specific tasks.
+                            </p>
+                            <a class="text-sm font-medium group-hover:text-white transition-colors duration-300"
+                                href="">
+                                Read More
+                                <span>
+                                    <i class="fa-solid fa-angles-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 3rd Card -->
+                    <div
+                        class="px-4 py-5 lg:px-6 lg:py-8 border border-gray-400 rounded-md group relative overflow-hidden">
+                        <!-- Hover Background -->
+                        <div
+                            class="absolute inset-0 -translate-y-full bg-secondary transition-transform duration-700 ease-in-out group-hover:translate-y-0 z-0">
+                        </div>
+                        <!-- Card Content -->
+                        <div class="relative z-10 flex flex-col gap-4">
+                            <!-- Icon -->
+                            <span>
+                                <i
+                                    class="fa-brands fa-unity text-3xl group-hover:text-white transition-colors duration-300"></i>
+                            </span>
+                            <h6 class="text-lg font-medium group-hover:text-white">
+                                Content Engineering
+                            </h6>
+                            <p class="text-sm text-justify opacity-80 leading-relaxed group-hover:text-white">
+                                UX team create web solutions that are both intuitively tailored
+                                to match our clients’ specific tasks.
+                            </p>
+                            <a class="text-sm font-medium group-hover:text-white transition-colors duration-300"
+                                href="">
+                                Read More
+                                <span>
+                                    <i class="fa-solid fa-angles-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!---bottom-->
+    </section>
+    <div class="-mt-15 grid grid-cols-12 lg:pl-20">
+        <div class="col-span-12 md:col-span-6 lg:col-span-3">
+            <img src="images/col-bgimage-3.jpg" alt="col-image">
+        </div>
+        <div class="col-span-12 md:col-span-6 lg:col-span-9 bg-secondary px-4 py-8 text-white">
+            <h1 class="text-3xl font-medium mb-5">
+                We Take Care of Your Technology Focus on Your Business
+            </h1>
+            <p class="text-sm opacity-80 text-justify leading-relaxed">
+                Since 2007 we have been a visionary and a reliable software engineering partner for
+                world-class brands. We are a boutique digital transformation consultancy and software
+                development.
+            </p>
+        </div>
+    </div>
+    <!---Trusted-Customers-end-->
+
+    <!----what-we-offer-start-->
+    <section>
+        <div class="mt-10">
+            <div
+                class="text-center relative pb-6 after:content-[''] after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-0 after:h-1 after:w-12 after:bg-secondary">
+                <h6 class="text-sm md:text-base text-secondary font-medium mb-2">What We offer For You</h6>
+                <div class="text-primary text-2xl md:text-3xl lg:text-4xl font-bold">
+                    <h1>Here are Some <span class="text-secondary italic font-bold font-display">Milestones</span></h1>
+                </div>
+            </div>
+            <div class="mt-10 md:mt-12 lg:mt-15 px-3 md:px-10 lg:px-15 max-w-7xl mx-auto">
+                <ul
+                    class="w-fit mx-auto flex gap-3 md:gap-0 flex-wrap justify-center items-center lg:border lg:border-gray-300 lg:divide-x lg:divide-gray-300 ">
+                    <li><a class=" border border-gray-300 lg:border-hidden px-4 py-3 md:px-8 md:py-4 lg:px-18 lg:py-12 block uppercase text-base text-primary font-medium hover:bg-secondary hover:text-white transition-all duration-150 ease-in-out"
+                            href="#">Hi-Tech</a></li>
+                    <li><a class=" border border-gray-300 lg:border-hidden px-4 py-3 md:px-8 md:py-4 lg:px-18 lg:py-12 block uppercase text-base text-primary font-medium hover:bg-secondary hover:text-white transition-all duration-150 ease-in-out"
+                            href="#">Industrial</a></li>
+                    <li><a class=" border border-gray-300 lg:border-hidden px-4 py-3 md:px-8 md:py-4 lg:px-18 lg:py-12 block uppercase text-base text-primary font-medium hover:bg-secondary hover:text-white transition-all duration-150 ease-in-out"
+                            href="#">Banking</a></li>
+                    <li><a class=" border border-gray-300 lg:border-hidden px-4 py-3 md:px-8 md:py-4 lg:px-18 lg:py-12 block uppercase text-base text-primary font-medium hover:bg-secondary hover:text-white transition-all duration-150 ease-in-out"
+                            href="#">Media</a></li>
+                    <li><a class=" border border-gray-300 lg:border-hidden px-4 py-3 md:px-8 md:py-4 lg:px-18 lg:py-12 block uppercase text-base  font-medium bg-secondary text-white"
+                            href="#">Medical</a></li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6 px-3 md:px-10 lg:px-15 max-w-7xl mx-auto mt-10 md:mt-12 lg:mt-15 shadow-lg shadow-blue-100">
+            <!--left-content--->
+            <div class="px-3 py-8">
+                <h1 class="text-2xl lg:text-3xl font-medium text-wrap mt-5 mb-5">Reason to get reject following
+                    Drwabacks
+                </h1>
+                <p class="text-sm text-accent leading-loose text-justify">
+                    High-tech industries play an important role in the modern economy, and often experience
+                    significantly
+                    higher pay than other industries. And Digital solutions have transformed the world’s.
+                </p>
+                <p class="text-sm text-accent leading-loose text-justify mb-5 mt-5">
+                    High-tech industries play an important role in the modern economy, and often experience
+                    significantly
+                    higher pay than other industries. And Digital solutions have transformed the world’s.
+                </p>
+                <ul class="flex flex-col gap-3">
+                    <li class="flex gap-3 items-center text-base text-primary font-medium">
+                        <span
+                            class="w-6 h-6 flex justify-center items-center rounded-full text-white bg-secondary text-xs">
+                            <i class="fa-solid fa-arrow-right"></i></span>
+                        Complete Software Development
+                    </li>
+                    <li class="flex gap-3 items-center text-base text-primary font-medium">
+                        <span
+                            class="w-6 h-6 flex justify-center items-center rounded-full text-white bg-secondary text-xs">
+                            <i class="fa-solid fa-arrow-right"></i></span>
+                        Practice maturity in hardware, firmware and middleware
+                    </li>
+                    <li class="flex gap-3 items-center text-base text-primary font-medium">
+                        <span
+                            class="w-6 h-6 flex justify-center items-center rounded-full text-white bg-secondary text-xs">
+                            <i class="fa-solid fa-arrow-right"></i></span>
+                        Device and field testing for electronics
+                    </li>
+                    <li class="flex gap-3 items-center text-base text-primary font-medium">
+                        <span
+                            class="w-6 h-6 flex justify-center items-center rounded-full text-white bg-secondary text-xs">
+                            <i class="fa-solid fa-arrow-right"></i></span>
+                        Device and field testing for electronics
+                    </li>
+                    <li class="flex gap-3 items-center text-base text-primary font-medium">
+                        <span
+                            class="w-6 h-6 flex justify-center items-center rounded-full text-white bg-secondary text-xs">
+                            <i class="fa-solid fa-arrow-right"></i></span>
+                        Practice maturity in hardware, firmware and middleware
+                    </li>
+                </ul>
+            </div>
+            <!---right-content---->
+            <div>
+                <img src="images/offer-right-image.jpg" alt="offer-image" loading="lazy">
+            </div>
+        </div>
+        </div>
+    </section>
+    <!----what-we-offer-end->
+
+    <!---carosue-start---->
+
+    <section
+        class="bg-[url(images/carousel-bg-image.png)] bg-cover bg-center bg-no-repeat bg-[#f7f9fe] mt-10 pt-10 pb-0">
+        <div class="px-4 md:px-8 max-w-7xl mx-auto ">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10  items-center">
+
+                <!-- LEFT COLUMN: HEADING + CAROUSEL -->
+                <div class="grid col-span-12 lg:col-span-6">
+                    <!-- Heading -->
+                    <div
+                        class="relative  mb-10 after:content-[''] after:absolute after:left-0 after:-bottom-4 after:w-12 after:h-1 after:bg-secondary">
+                        <h6 class="text-base md:text-lg text-secondary font-normal mb-4">
+                            About us
+                        </h6>
+
+                        <div class="text-primary text-2xl md:text-3xl font-bold">
+                            <h1>We Deal With The Aspects of</h1>
+                            <h1>Professional <span class="text-secondary italic">IT Services</span></h1>
+                        </div>
+                    </div>
+                    <!-- Card 1 -->
+                    <div class="bg-white px-6 py-8 relative z-10">
+                        <div class="flex flex-col justify-center items-center text-center">
+                            <img class="w-20 h-20 rounded-full object-cover mb-5 mx-auto" src="images/user-1.jpg"
+                                alt="Victor Williamson">
+                            <p class="text-accent text-base leading-relaxed mb-4">
+                                Our team discussed every single detail to make sure Creatives Planet is the most
+                                versatile and unique theme created so far. No coding skills.
+                            </p>
+
+                            <div class="text-yellow-400 mb-3 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <h3 class="text-lg font-medium text-primary">
+                                Victor Williamson
+                            </h3>
+                            <p class="text-xs text-accent">
+                                Web Developer
+                            </p>
+                            <div class="space-x-1 mt-3 mb-4">
+                                <span class=" inline-block w-3 h-2.5 rounded-full bg-secondary"></span>
+                                <span class=" inline-block w-7 h-2.5 rounded-md bg-gray-400"></span>
+                                <span class=" inline-block w-3 h-2.5 rounded-full bg-secondary"></span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6 border-t border-gray-300">
+                            <span class="text-secondary text-3xl mt-7"><i class="fa-solid fa-phone-volume"></i></span>
+                            <div class="mt-7">
+                                <h6 class="text-sm text-accent">Need a Service and ready to book? Call Us</h6>
+                                <h6 class="text-base font-medium">Toll Free Number: <span
+                                        class="text-secondary font-medium">1800 123 456</span></h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN: IMAGE -->
+                <div class="grid col-span-12 lg:col-span-6 lg:pl-25 mt-10">
+                    <div class="relative">
+                        <img src="images/carosel-right.png" alt="carousel-image">
+                        <div
+                            class="absolute top-0 left-0 lg:-left-30 bg-white px-6 py-6 flex justify-start gap-5 border-2 border-gray-300">
+                            <h1 class="text-secondary text-7xl font-bold">25</h1>
+                            <div class="flex flex-col gap-1">
+                                <h6 class="text-sm font-medium text-primary">Years </h6>
+                                <h6 class="text-sm font-medium text-primary">of Experience</h6>
+                                <h6 class="text-sm font-medium text-primary">IT Business</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!----carosue-end---->
+
+    <!--Youtube-Section-->
+    <section class="lg:-mt-30">
+        <div>
+            <div class="relative min-h-[400px] p-10 oveflow-hidden">
+                <div class="absolute inset-0 bg-cover bg-center bg-no-repeat bg-[url(images/youtube-bg-banner.jpg)]">
+                </div>
+                <div class="absolute inset-0 bg-primary opacity-80"></div>
+
+                <div
+                    class="relative z-10 flex flex-col justify-center items-center pt-10 pb-10 md:pt-20 lg:pt-25 lg:pb-20 px-10 text-white">
+                    <div class="size-25 bg-secondary flex justify-center items-center rounded-full mb-5">
+                        <a href="https://www.youtube.com/watch?v=example" target="_blank" rel="noopener noreferrer">
+                            <i class="fa-solid fa-play text-xl"></i>
+                        </a>
+                    </div>
+
+                    <div class="text-center">
+                        <h1
+                            class="block md:hidden text-2xl md:text-3xl lg:text-4xl font-medium md:leading-relaxed mt-5">
+                            We Provide Outsourced IT Servicse
+                            For Small and <span class="italic">Mide Size Busineses</span>
+                        </h1>
+                        <h1 class="hidden md:block text-2xl md:text-3xl lg:text-4xl font-medium leading-relaxed">
+                            We Provide Outsourced IT Servicse
+                            <br>
+                            For Small and <span class="italic">Mide Size Busineses</span>
+                        </h1>
+                        <p class="text-base text-gray-300 leading-relaxed mt-5">
+                            Appropriate for your specific business, making it easy for
+                            <br>
+                            you to have quality IT services. What We Do
+                        </p>
+                    </div>
+
+                    <a class="bg-transparent px-6 mt-8 py-3 border-2 border-gray-100 text-sm font-medium hover:bg-white hover:text-primary transition-all duration-200 ease-in-out"
+                        href="">More Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Youtube-Section-->
+    <!---portfolio-sectoin----->
+    <section class="relative z-10">
+        <div class="pt-10 lg:pt-15">
+            <div
+                class="relative text-center pb-6 after:content-[''] after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-0 after:h-1 after:w-12 after:bg-secondary">
+                <h6 class="text-sm md:text-base text-secondary font-medium mb-2">Look at Portfolio</h6>
+                <div class="text-primary text-2xl md:text-3xl lg:text-4xl font-bold">
+                    <h1>Check Out Our <span class="text-secondary italic font-bold font-display">Portfolio</span></h1>
+                </div>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-10 px-3 md:px-10 max-w-7xl mx-auto">
+            <!---1st-card-->
+            <div class="group relative overflow-hidden">
+                <img class="portfolio-image-transition" src="images/portfolio-card-1.jpg" alt="Portfolio Item 1">
+                <div class="portfolio-card-hover">
+                    <h6 class="text-sm font-normal">Business, Campaign</h6>
+                    <a class="text-base uppercase font-bold mt-2" href="#">Innovative Technology</a>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden">
+                <img class="portfolio-image-transition" src="images/portfolio-card-2.jpg" alt="Portfolio Item 1">
+                <div class="portfolio-card-hover">
+                    <h6 class="text-sm font-normal">Business, Campaign</h6>
+                    <a class="text-base uppercase font-bold mt-2" href="#">Innovative Technology</a>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden">
+                <img class="portfolio-image-transition" src="images/portfolio-card-3.jpg" alt="Portfolio Item 1">
+                <div class="portfolio-card-hover">
+                    <h6 class="text-sm font-normal">Business, Campaign</h6>
+                    <a class="text-base uppercase font-bold mt-2" href="#">Innovative Technology</a>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden">
+                <img class="portfolio-image-transition" src="images/portfolio-card-4.jpg" alt="Portfolio Item 1">
+                <div class="portfolio-card-hover">
+                    <h6 class="text-sm font-normal">Business, Campaign</h6>
+                    <a class="text-base uppercase font-bold mt-2" href="#">Innovative Technology</a>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden">
+                <img class="portfolio-image-transition" src="images/portfolio-card-2.jpg" alt="Portfolio Item 1">
+                <div class="portfolio-card-hover">
+                    <h6 class="text-sm font-normal">Business, Campaign</h6>
+                    <a class="text-base uppercase font-bold mt-2" href="#">Innovative Technology</a>
+                </div>
+            </div>
+
+            <div class="group relative overflow-hidden">
+                <img class="portfolio-image-transition" src="images/portfolio-card-1.jpg" alt="Portfolio Item 1">
+                <div class="portfolio-card-hover">
+                    <h6 class="text-sm font-normal">Business, Campaign</h6>
+                    <a class="text-base uppercase font-bold mt-2" href="#">Innovative Technology</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!---Portfoilio-section-end-->
+
+    <!---brands-section-start-->
+    <section class="bg-secondary lg:-mt-20 lg:mb-20">
+        <div class="pt-10 pb-5 md:pt-15 lg:pt-40 lg:pb-15">
+            <div class="flex flex-wrap justify-center items-center gap-20">
+                <div class="relative group">
+                    <img src="images/client-01.png" alt="client-image">
+                    <span class="hover-open-brand-notification">
+                        client-05
+                    </span>
+                </div>
+                <div class="relative group">
+                    <img src="images/client-02.png" alt="client-image">
+                    <span class="hover-open-brand-notification">
+                        client-02
+                    </span>
+                </div>
+                <div class="relative group">
+                    <img src="images/client-05.png" alt="client-image">
+                    <span class="hover-open-brand-notification">
+                        client-05
+                    </span>
+                </div>
+                <div class="relative group">
+                    <img src="images/client-02.png" alt="client-image">
+                    <span class="hover-open-brand-notification">
+                        client-02
+                    </span>
+                </div>
+                <div class="relative group">
+                    <img src="images/client-01.png" alt="client-image">
+                    <span class="hover-open-brand-notification">
+                        client-01
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--brands-section-end-->
+
+    <!---Blog-section-start-->
+    <section>
+        <div>
+            <div
+                class="text-center relative pb-6 after:content-[''] after:absolute after:left-1/2 after:-translate-x-1/2 after:bottom-0 after:h-1 after:w-12 after:bg-secondary">
+                <h6 class="text-sm md:text-base  text-secondary font-medium mb-1">Our Blog</h6>
+                <div class="text-primary text-2xl md:text-3xl lg:text-4xl font-bold">
+                    <h1>Check Out Our Latest <span class="text-secondary italic font-bold font-display">Blog</span></h1>
+                </div>
+            </div>
+            <div class="mt-10 px-3 md:px-5 max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 lg:gap-6">
+
+                    <!-- Blog Card -->
+                    <div>
+                        <div class="group relative overflow-hidden">
+                            <!-- Image -->
+                            <div class="overflow-hidden">
+                                <img class="w-full h-auto scale-100 transition-transform duration-1000 ease-in-out group-hover:scale-110"
+                                    src="images/blog-1.jpg" alt="Blog Image">
+                            </div>
+                            <!-- Plus Icon -->
+                            <a class=" blog-plus-icon" href="">
+                                +
+                            </a>
+                            <!-- Center Expanding Overlay -->
+                            <div class="blog-card-black-overlay "></div>
+                        </div>
+                        <div class="bg-white px-4 py-5 shadow-md">
+                            <div
+                                class="flex flex-col relative z-10 -mt-10 ml-10 bg-secondary text-white w-fit px-4 py-1">
+                                <h6>17</h6>
+                                <h5>Apr</h5>
+                            </div>
+                            <h1 class="mt-3">
+                                <a class="text-base md:text-lg text-secondary hover:text-primary font-bold" href="">You
+                                    must try20 secret Of Digital Transform</a>
+                            </h1>
+                            <div class="flex gap-5 py-1.5 mt-3 border-t border-b  border-gray-300">
+                                <div>
+                                    <span class="text-primary text-xs"><i class="fa-solid fa-comments"></i>
+                                        <span class="text-accent text-sm ml-2">2,Comments</span>
+                                    </span>
+
+                                </div>
+                                <div>
+                                    <span class="text-primary text-xs"><i class="fa-solid fa-user"></i>
+                                        <span class="text-accent text-sm ml-2">2,Comments</span>
+                                    </span>
+
+                                </div>
+                            </div>
+                            <p class="text-sm leading-loose text-justify text-accent mt-3 mb-3">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the...
+                            </p>
+                            <a class="text-secondary text-sm font-medium" href="">
+                                Read more
+                                <i class="fa-solid fa-angles-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card -->
+                    <div>
+                        <div class="group relative overflow-hidden">
+                            <!-- Image -->
+                            <div class="overflow-hidden">
+                                <img class="w-full h-auto scale-100 transition-transform duration-1000 ease-in-out group-hover:scale-110"
+                                    src="images/blog-1.jpg" alt="Blog Image">
+                            </div>
+                            <!-- Plus Icon -->
+                            <a class=" blog-plus-icon" href="">
+                                +
+                            </a>
+                            <!-- Center Expanding Overlay -->
+                            <div class="blog-card-black-overlay "></div>
+                        </div>
+                        <div class="bg-white px-4 py-5 shadow-md">
+                            <div
+                                class="flex flex-col relative z-10 -mt-10 ml-10 bg-secondary text-white w-fit px-4 py-1">
+                                <h6>17</h6>
+                                <h5>Apr</h5>
+                            </div>
+                            <h1 class="mt-3">
+                                <a class="text-base md:text-lg text-secondary hover:text-primary font-bold" href="">You
+                                    must try20 secret Of Digital Transform</a>
+                            </h1>
+                            <div class="flex gap-5 py-1.5 mt-3 border-t border-b  border-gray-300">
+                                <div>
+                                    <span class="text-primary text-xs"><i class="fa-solid fa-comments"></i>
+                                        <span class="text-accent text-sm ml-2">2,Comments</span>
+                                    </span>
+
+                                </div>
+                                <div>
+                                    <span class="text-primary text-xs"><i class="fa-solid fa-user"></i>
+                                        <span class="text-accent text-sm ml-2">2,Comments</span>
+                                    </span>
+
+                                </div>
+                            </div>
+                            <p class="text-sm leading-loose text-justify text-accent mt-3 mb-3">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the...
+                            </p>
+                            <a class="text-secondary text-sm font-medium" href="">
+                                Read more
+                                <i class="fa-solid fa-angles-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card -->
+                    <div>
+                        <div class="group relative overflow-hidden">
+                            <!-- Image -->
+                            <div class="overflow-hidden">
+                                <img class="w-full h-auto scale-100 transition-transform duration-1000 ease-in-out group-hover:scale-110"
+                                    src="images/blog-1.jpg" alt="Blog Image">
+                            </div>
+                            <!-- Plus Icon -->
+                            <a class=" blog-plus-icon" href="">
+                                +
+                            </a>
+                            <!-- Center Expanding Overlay -->
+                            <div class="blog-card-black-overlay "></div>
+                        </div>
+                        <div class="bg-white px-4 py-5 shadow-md">
+                            <div
+                                class="flex flex-col relative z-10 -mt-10 ml-10 bg-secondary text-white w-fit px-4 py-1">
+                                <h6>17</h6>
+                                <h5>Apr</h5>
+                            </div>
+                            <h1 class="mt-3">
+                                <a class="text-base md:text-lg text-secondary hover:text-primary font-bold" href="">You
+                                    must try20 secret Of Digital Transform</a>
+                            </h1>
+                            <div class="flex gap-5 py-1.5 mt-3 border-t border-b  border-gray-300">
+                                <div>
+                                    <span class="text-primary text-xs"><i class="fa-solid fa-comments"></i>
+                                        <span class="text-accent text-sm ml-2">2,Comments</span>
+                                    </span>
+
+                                </div>
+                                <div>
+                                    <span class="text-primary text-xs"><i class="fa-solid fa-user"></i>
+                                        <span class="text-accent text-sm ml-2">2,Comments</span>
+                                    </span>
+
+                                </div>
+                            </div>
+                            <p class="text-sm leading-loose text-justify text-accent mt-3 mb-3">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the...
+                            </p>
+                            <a class="text-secondary text-sm font-medium" href="">
+                                Read more
+                                <i class="fa-solid fa-angles-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--blog-section-end-->
+
+    <!----footer-top--->
+    <section class="relative bg-secondary mt-10">
+        <div class="absolute inset-0 bg-[url('images/footer-top.jpg')] bg-cover bg-center opacity-10"></div>
+        <div class="px-3 md:px-10 py-10 max-w-6xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-16 items-center">
+                <div class="order-1 md:order-2">
+                    <a href="">
+                        <img class="max-h-11" src="images/footer-logo.png" alt="logo">
+                    </a>
+                </div>
+                <div class="flex gap-2 items-center order-2 md:order-1">
+                    <span class="text-white text-3xl"><i class="fa-solid fa-location-dot"></i></span>
+                    <h6 class="text-white opacity-70 text-base">4789 Melmorn Street, Zakilahon Ton Mashintron Town USA
+                    </h6>
+                </div>
+                <div class=" order-3 md:order-3">
+                    <a class="bg-transparent px-6 mt-8 py-3 border-2 border-gray-100 text-sm text-white font-medium hover:bg-white hover:text-primary transition-all duration-200 ease-in-out"
+                        href=""><span> <i class="fa-regular fa-envelope-open mr-2"></i></span> info@Example.com </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!---footer-end-->
+
+
+    <!---main-footer-start-->
+    <section class="relative bg-primary ">
+        <div class="absolute inset-0 bg-[url('images/footer-bottom.jpg')] bg-cover bg-center opacity-100"></div>
+        <div class="px-3 py-5 md:px-10 md:py-7 max-w-7xl mx-auto relative z-10 ">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-5 md:gap-x-7 lg:gap-x-10">
+                <!--1st-->
+                <div class="flex flex-col gap-5 mt-5">
+                    <h1 class="text-white text-xl">About Our Company</h1>
+                    <p class="text-[#ffffffcc] text-sm leading-relaxed text-justify">
+                        We are the best world Information Technology Company. Providing the highest quality in
+                        hardware
+                        &amp; Network solutions. About more than 20 years of experience and 1000 of innovative
+                        achievements.
+                    </p>
+                    <div class="flex  items-center gap-4 bg-[#222c40] px-4 py-6 ring ring-[#2e384d]">
+                        <div>
+                            <span
+                                class="size-12 flex justify-center items-center bg-secondary text-white text-lg rounded-full ring ring-primary"><i
+                                    class="fa-regular fa-clock"></i></span>
+                        </div>
+                        <div>
+                            <p class="text-[#ffffffcc] text-sm">Talk To Our Support</p>
+                            <h6 class="text-lg text-white font-medium">+1 002-123-4567</h6>
+                        </div>
+                    </div>
+                </div>
+                <!---2nd---->
+                <div class="flex flex-col gap-5 mt-5">
+                    <h6 class="text-white text-xl font-medium">Quick Links</h6>
+                    <ul class="flex flex-col gap-3.5 text-white">
+                        <li>
+                            <a href="contact.html"
+                                class="flex items-center gap-1 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Make an Appointment
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Customer Service
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="services.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Department Services
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="about.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                About Our Company
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="portfolio.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Our Case Studies
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Free Consultation
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="team.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Meet Our Experts
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="about.html"
+                                class="flex items-center gap-2 text-sm hover:text-secondary transition-colors duration-200">
+                                <span aria-hidden="true" class="text-xs"><i class="fa-solid fa-angles-right"></i></span>
+                                Our Business Growth
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+                <!---3rd---->
+                <div class="flex flex-col gap-5 mt-5">
+                    <h6 class="text-white text-xl font-medium">Latest News</h6>
+                    <ul class="flex flex-col gap-4">
+                        <li class="flex items-center gap-3">
+                            <a href="">
+                                <img class="w-17.5 h-17.5 p-1 border border-gray-600" src="images/footer-mini-image.jpg"
+                                    alt="">
+                            </a>
+                            <div>
+                                <a class="text-sm hover:text-secondary transition-colors duration-200 text-white"
+                                    href="">Define World Best IT Solutions Technology</a>
+                                <span class="block text-[#ffffffcc] text-xs"><i class="fa-regular fa-calendar-days"></i>
+                                    May 3, 2019</span>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <a href="">
+                                <img class="w-17.5 h-17.5 p-1 border border-gray-600 "
+                                    src="images/footer-mini-image.jpg" alt="">
+                            </a>
+                            <div>
+                                <a class="text-sm hover:text-secondary transition-colors duration-200 text-white"
+                                    href="">Define World Best IT Solutions Technology</a>
+                                <span class="block text-[#ffffffcc] text-xs"><i class="fa-regular fa-calendar-days"></i>
+                                    May 3, 2019</span>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <a href="">
+                                <img class="w-17.5 h-17.5 p-1 border border-gray-600 "
+                                    src="images/footer-mini-image.jpg" alt="">
+                            </a>
+                            <div>
+                                <a class="text-sm hover:text-secondary transition-colors duration-200 text-white"
+                                    href="">Define World Best IT Solutions Technology</a>
+                                <span class="block text-[#ffffffcc] text-xs"><i class="fa-regular fa-calendar-days"></i>
+                                    May 3, 2019</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!----4th---->
+                <div class="flex flex-col gap-5 mt-5">
+                    <h6 class="text-white text-xl font-medium">Latest News</h6>
+                    <p class="text-sm text-[#ffffffcc]">
+                        Sign up today for hints, tips and the latest product news
+                    </p>
+                    <div class="relative w-full max-w-xl">
+                        <form action="" method="post" class="relative">
+                            <!-- Email Input -->
+                            <input class="w-full bg-[#222c40] text-white text-sm pl-10 pr-36 py-4
+                            ring-1 ring-[#2e384d] placeholder:text-[#ffffffcc] focus:outline-none focus:ring-2 focus:ring-secondary
+                                transition-all duration-200" type="email" name="email" placeholder="Email Address"
+                                aria-label="Email Address" required>
+
+                            <!-- Email Icon -->
+                            <span
+                                class="absolute left-4 top-1/2 -translate-y-1/2 text-[#ffffffcc] text-sm pointer-events-none">
+                                <i class="fa-regular fa-envelope"></i>
+                            </span>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="absolute right-0 top-0 h-full bg-secondary px-6 text-white text-sm font-medium
+                                hover:opacity-90 transition-opacity duration-200">
+                                <i class="fa-regular fa-paper-plane ml-2"></i>
+                            </button>
+
+                        </form>
+                    </div>
+                    <h6 class="text-white text-xl font-medium">Follow us On</h6>
+                    <ul class="flex flex-row gap-3">
+                        <li class="relative group">
+                            <a class="size-8 rounded-full ring ring-white text-white flex justify-center items-center text-sm hover:bg-secondary transition-all ease-in-out duration-200 hover:ring-white/70"
+                                href=""><span><i class="fa-brands fa-facebook-f"></i></span></a>
+                            <span class="hover-open-footer-notification">Facebook</span>
+                        </li>
+                        <li class="relative group">
+                            <a class="size-8 rounded-full ring ring-white text-white flex justify-center items-center text-sm hover:bg-secondary transition-all ease-in-out duration-200 hover:ring-white/70"
+                                href=""><span><i class="fa-brands fa-twitter"></i></span></a>
+                            <span class="hover-open-footer-notification">Twitter</span>
+                        </li>
+                        <li class="relative group">
+                            <a class="size-8 rounded-full ring ring-white text-white flex justify-center items-center text-sm hover:bg-secondary transition-all ease-in-out duration-200 hover:ring-white/70"
+                                href=""><span><i class="fa-brands fa-instagram"></i></span></a>
+                            <span class="hover-open-footer-notification">Instagram</span>
+                        </li>
+                        <li class="relative group">
+                            <a class="size-8 rounded-full ring ring-white text-white flex justify-center items-center text-sm hover:bg-secondary transition-all ease-in-out duration-200 hover:ring-white/70"
+                                href=""><span><i class="fa-brands fa-linkedin"></i></span></a>
+                            <span class="hover-open-footer-notification">Linkedin</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!---copy-right-->
+    <div class="bg-primary text-white">
+        <div class="px-3 py-3 md:px-10 md:py-6 max-w-7xl mx-auto">
+            <div class="flex flex-col gap-5 md:flex-row md:justify-between flex-wrap">
+                <!--left-->
+                <div>
+                    <span class="text-gray-300 text-sm">
+                        Copyright &#169 <a class="text-white hover:text-secondary" href="#">Altech</a> Template by <a
+                            class="text-white hover:text-secondary" href="#">Themetectmount</a>
+                    </span>
+                </div>
+                <div>
+                    <ul class="flex items-center gap-2 text-sm">
+                        <li class="after:ml-2 after:mr-2 after:content-['|']">About Us</li>
+                        <li class="after:ml-2 after:mr-2 after:content-['|']">Services</li>
+                        <li class="after:ml-2 after:mr-2 after:content-['|']">Privacy</li>
+                        <li> <img src="images/footer-payment-img.png" alt="footer-payment"></li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---main-footer-end-->
+    <script src="script.js"></script>
+</body>
+
+</html>
